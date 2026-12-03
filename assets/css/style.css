@@ -170,14 +170,13 @@ button:disabled { cursor: not-allowed; }
 .link-quiet:hover { text-decoration-color: var(--green-300); }
 
 /* ---------- Brand (official logo) ---------- */
-/* The logo's shield interior is transparent and designed for light grounds,
-   so it always sits on a white plate. On the scrolled white header the plate disappears. */
-.brand {
-  display: inline-flex; align-items: center;
-  background: var(--white); border-radius: 12px;
-  padding: 6px 14px 6px 8px;
-}
-.brand img { height: 44px; width: auto; }
+/* No plate. On dark grounds (header over the hero, footer) the logo is reversed to all-white with
+   brightness(0) invert(1), which keeps its transparency. On the white scrolled header and the open
+   mobile menu it switches back to the full-colour primary logo. */
+.brand { display: inline-flex; align-items: center; min-height: 44px; border-radius: 6px; }
+.brand img { height: 44px; width: auto; transition: filter 0.3s var(--ease); }
+.site-header .brand img { filter: brightness(0) invert(1); }
+.site-header.is-scrolled .brand img, .site-header.menu-open .brand img { filter: none; }
 
 /* =========================================================
    1. HEADER
@@ -617,8 +616,9 @@ button:disabled { cursor: not-allowed; }
   display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
   padding-bottom: clamp(2.5rem, 5vw, 4rem); border-bottom: 1px solid var(--border-inv);
 }
-.footer-brand .brand { padding: 14px 18px; border-radius: var(--r-md); }
-.footer-brand .brand img { height: 112px; }
+/* Footer: reversed (all-white) logo straight on navy, no plate. The filter turns every inked pixel white
+   and keeps the transparency, so the shield's open interior shows the navy through. */
+.footer-brand .brand img { height: 112px; filter: brightness(0) invert(1); }
 .footer-statement {
   margin-top: 1.75rem; max-width: 26ch;
   font-size: clamp(1.4rem, 1.05rem + 1.2vw, 2rem); line-height: 1.25; font-weight: 600; letter-spacing: -0.015em;
@@ -783,7 +783,6 @@ html.lenis, html.lenis body { height: auto; }
 }
 
 @media (max-width: 480px) {
-  .brand { padding: 5px 10px 5px 6px; }
   .brand img { height: 34px; }
   .footer-grid { grid-template-columns: minmax(0, 1fr); }
   .stage-tag { font-size: 0.82rem; padding: 0.85rem 1.1rem; }
