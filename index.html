@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PT Yasa Optima Daya Ecoclean (YODE) | Layanan Kebersihan Profesional untuk Bisnis</title>
+  <meta name="description" content="Tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja komersial, area produksi F&amp;B, dan fasilitas umum.">
+  <meta name="theme-color" content="#0c2c4e">
+  <link rel="icon" type="image/png" href="assets/img/yode-logomark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <!-- Brand guideline: Montserrat Bold (primary), Inter Regular (secondary) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Motion: hide hero pieces before first paint only when motion is allowed; failsafe reveals after 2.5s if scripts never arrive -->
+  <script>
+    (function (d) {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      d.classList.add("motion-pending");
+      setTimeout(function () { d.classList.remove("motion-pending"); }, 2500);
+    })(document.documentElement);
+  </script>
+  <!-- GSAP + ScrollTrigger (scroll animation) and Lenis (smooth scroll). Deferred: never block render. -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke konten</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ 1. NAVBAR ============ -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <!-- Logo resmi (secondary/horizontal) dari Logo Yode.jpeg. TODO: ganti dengan file vektor SVG resmi bila tersedia. -->
+      <a class="brand" href="#beranda">
+        <img src="assets/img/yode-logo-horizontal.png" width="389" height="129"
+             alt="PT Yasa Optima Daya Ecoclean, kembali ke atas">
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama" data-nav>
+        <ul>
+          <li><a href="#beranda" data-navlink>Beranda</a></li>
+          <li><a href="#sektor" data-navlink>Sektor</a></li>
+          <li><a href="#keunggulan" data-navlink>Keunggulan</a></li>
+          <li><a href="#testimoni" data-navlink>Testimoni</a></li>
+          <li><a href="#artikel" data-navlink>Artikel</a></li>
+          <li><a href="#kontak" data-navlink>Kontak</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="#konsultasi" data-cta>Schedule Quick Call</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="#konsultasi" data-cta>
+          Schedule Quick Call
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+          <span class="visually-hidden" data-menu-label>Buka menu</span>
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 2. HERO + 3. STATISTIK ============ -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <img class="hero-media"
+           src="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?w=1600&amp;q=75&amp;auto=format&amp;fit=crop"
+           srcset="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?w=800&amp;q=70&amp;auto=format&amp;fit=crop 800w,
+                   https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?w=1280&amp;q=72&amp;auto=format&amp;fit=crop 1280w,
+                   https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?w=1920&amp;q=75&amp;auto=format&amp;fit=crop 1920w,
+                   https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?w=2560&amp;q=75&amp;auto=format&amp;fit=crop 2560w"
+           sizes="100vw" width="1920" height="1280" fetchpriority="high"
+           alt="Petugas kebersihan mengepel lantai lobi gedung komersial dengan rambu lantai basah terpasang">
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-body">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">Kebersihan Modern dengan Tenaga Ahli Bersertifikat</h1>
+          <p class="hero-lead">Tenaga kebersihan harian dan deep cleaning untuk fasilitas kesehatan, ruang kerja komersial, area produksi F&amp;B, dan fasilitas umum.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#konsultasi" data-cta>
+              Schedule Quick Call
+              <span class="btn-dot" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <a class="link-quiet" href="#sektor">Lihat sektor yang kami layani</a>
+          </div>
+        </div>
+
+        <a class="hero-card" href="#keunggulan">
+          <span class="hero-card-media">
+            <img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?w=640&amp;q=70&amp;auto=format&amp;fit=crop"
+                 width="640" height="427" alt="" loading="lazy">
+          </span>
+          <span class="hero-card-text">
+            <span class="hero-card-title">Setiap tugas tercatat di Task Management System kami</span>
+            <span class="circle-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+      </div>
+
+      <div class="container">
+        <dl class="stats" aria-label="Pencapaian PT YODE">
+          <div class="stat"><dt>Tahun pengalaman</dt><dd>10+</dd></div>
+          <div class="stat"><dt>Klien bisnis</dt><dd>500+</dd></div>
+          <div class="stat"><dt>Staf kebersihan</dt><dd>100+</dd></div>
+          <div class="stat"><dt>Ruang ditangani</dt><dd>800+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 4. WORKPLACES ============ -->
+    <section class="workplaces" id="sektor" aria-labelledby="sektor-title">
+      <div class="panel-dark">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow eyebrow--light">Workplaces</p>
+              <h2 id="sektor-title" class="h2">Satu standar kerja untuk enam lingkungan yang berbeda</h2>
+            </div>
+            <div class="workplaces-aside">
+              <p>Setiap lingkungan punya ritme dan risikonya sendiri. Kami juga menangani ruang produksi makanan &amp; minuman serta deep cleaning bangunan pasca renovasi.</p>
+              <div class="rail-controls">
+                <button class="rail-btn" type="button" data-rail-prev aria-controls="sector-rail" aria-label="Sektor sebelumnya">
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="rail-btn" type="button" data-rail-next aria-controls="sector-rail" aria-label="Sektor berikutnya">
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="rail" id="sector-rail" data-rail tabindex="0" aria-label="Daftar sektor, geser untuk melihat semuanya">
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=720&amp;q=70&amp;auto=format&amp;fit=crop&amp;crop=center"
+                   width="720" height="900" loading="lazy" alt="Koridor kantor modern dengan lantai yang bersih">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">01</span>
+              <h3 class="sector-title">Office</h3>
+              <p>Ruang kerja komersial dengan jadwal kebersihan harian, dari meja kerja hingga pantry.</p>
+            </div>
+          </li>
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=720&amp;q=70&amp;auto=format&amp;fit=crop"
+                   width="720" height="900" loading="lazy" alt="Area resepsionis fasilitas kesehatan">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">02</span>
+              <h3 class="sector-title">Medical</h3>
+              <p>Klinik dan fasilitas pelayanan kesehatan, dengan pembagian area sesuai tingkat risikonya.</p>
+            </div>
+          </li>
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1580256081112-e49377338b7f?w=720&amp;q=70&amp;auto=format&amp;fit=crop"
+                   width="720" height="900" loading="lazy" alt="Troli housekeeping di koridor hotel">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">03</span>
+              <h3 class="sector-title">Hospitality</h3>
+              <p>Lobi, koridor, dan area publik hotel yang harus tetap rapi sepanjang hari.</p>
+            </div>
+          </li>
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=720&amp;q=70&amp;auto=format&amp;fit=crop"
+                   width="720" height="900" loading="lazy" alt="Area latihan beban di pusat kebugaran">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">04</span>
+              <h3 class="sector-title">Fitness</h3>
+              <p>Gym, studio pilates, dan ruang ganti dengan frekuensi pemakaian yang tinggi.</p>
+            </div>
+          </li>
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?w=720&amp;q=70&amp;auto=format&amp;fit=crop"
+                   width="720" height="900" loading="lazy" alt="Deretan kursi penonton di auditorium teater">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">05</span>
+              <h3 class="sector-title">Theater</h3>
+              <p>Auditorium dan area penonton, siap sebelum pintu dibuka dan setelah pertunjukan usai.</p>
+            </div>
+          </li>
+          <li class="sector">
+            <figure class="sector-media">
+              <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=720&amp;q=70&amp;auto=format&amp;fit=crop"
+                   width="720" height="900" loading="lazy" alt="Ruang kelas dengan deretan meja dan kursi">
+            </figure>
+            <div class="sector-body">
+              <span class="sector-index">06</span>
+              <h3 class="sector-title">Education</h3>
+              <p>Ruang kelas, laboratorium, dan area komunal sekolah maupun kampus.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 5. KEUNGGULAN KAMI ============ -->
+    <section class="advantages section" id="keunggulan" aria-labelledby="keunggulan-title">
+      <div class="container advantages-grid">
+        <div class="advantages-copy">
+          <p class="eyebrow">Keunggulan Kami</p>
+          <h2 id="keunggulan-title" class="h2">Standar kerja yang bisa Anda periksa, bukan sekadar dijanjikan</h2>
+
+          <div class="accordion" data-accordion>
+            <div class="acc-item is-open" data-acc-item data-image="0">
+              <h3 class="acc-heading">
+                <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="acc-panel-1" id="acc-btn-1">
+                  <span class="acc-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="m9.5 9 1.8 1.8L14.8 7.3M8.6 13.6 7.5 21l4.5-2.4 4.5 2.4-1.1-7.4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="acc-title">Ahli Bersertifikat</span>
+                  <span class="acc-num" aria-hidden="true">01</span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="acc-panel-1" role="region" aria-labelledby="acc-btn-1">
+                <p>Tim kebersihan bersertifikat untuk area dengan protokol khusus, dari fasilitas kesehatan hingga ruang produksi makanan dan minuman.</p>
+              </div>
+            </div>
+
+            <div class="acc-item" data-acc-item data-image="1">
+              <h3 class="acc-heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-panel-2" id="acc-btn-2">
+                  <span class="acc-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="m8 9 1.4 1.4L12 8M8 15l1.4 1.4L12 14M14.5 9.5H16.5M14.5 15.5H16.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="acc-title">Task Management System PT YODE</span>
+                  <span class="acc-num" aria-hidden="true">02</span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="acc-panel-2" role="region" aria-labelledby="acc-btn-2" hidden>
+                <p>Setiap tugas dijadwalkan dan dicatat melalui sistem manajemen tugas internal kami, sehingga pekerjaan di tiap area lebih mudah dipantau dan dievaluasi.</p>
+              </div>
+            </div>
+
+            <div class="acc-item" data-acc-item data-image="2">
+              <h3 class="acc-heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-panel-3" id="acc-btn-3">
+                  <span class="acc-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 19c0-8 5-13.5 14-14-.4 9-5.8 14-14 14Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M5 19c3-4.2 6-6.8 9.5-8.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="acc-title">Produk Ramah Lingkungan</span>
+                  <span class="acc-num" aria-hidden="true">03</span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="acc-panel-3" role="region" aria-labelledby="acc-btn-3" hidden>
+                <p>Produk pembersih ramah lingkungan yang dipilih sesuai jenis permukaan dan kebutuhan tiap area kerja.</p>
+              </div>
+            </div>
+
+            <div class="acc-item" data-acc-item data-image="3">
+              <h3 class="acc-heading">
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-panel-4" id="acc-btn-4">
+                  <span class="acc-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="m15 15 5 5M8 10.5h5M10.5 8v5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="acc-title">Perhatian terhadap Detail</span>
+                  <span class="acc-num" aria-hidden="true">04</span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="acc-panel-4" role="region" aria-labelledby="acc-btn-4" hidden>
+                <p>Sudut ruangan, sambungan lantai, dan titik sentuh yang sering terlewat masuk dalam checklist kerja harian.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="advantages-visual" aria-hidden="true">
+          <div class="stage">
+            <img class="stage-img is-active" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1000&amp;q=72&amp;auto=format&amp;fit=crop" width="1000" height="1250" loading="lazy" alt="">
+            <img class="stage-img" src="https://images.unsplash.com/photo-1606327054629-64c8b0fd6e4f?w=1000&amp;q=72&amp;auto=format&amp;fit=crop" width="1000" height="1250" loading="lazy" alt="">
+            <img class="stage-img" src="https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?w=1000&amp;q=72&amp;auto=format&amp;fit=crop" width="1000" height="1250" loading="lazy" alt="">
+            <img class="stage-img" src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=1000&amp;q=72&amp;auto=format&amp;fit=crop" width="1000" height="1250" loading="lazy" alt="">
+          </div>
+          <p class="stage-tag"><span><span data-stage-num>01</span> / 04</span> <span class="stage-sep"></span> <span data-stage-label>Ahli Bersertifikat</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. TESTIMONI KLIEN ============ -->
+    <!-- TODO: semua isi testimoni di bawah adalah placeholder. Ganti dengan testimoni klien asli yang sudah disetujui. -->
+    <section class="testimonials section" id="testimoni" aria-labelledby="testimoni-title">
+      <div class="container testimonials-grid">
+        <div class="testimonials-head">
+          <p class="eyebrow">Testimoni Klien</p>
+          <h2 id="testimoni-title" class="h2">Cerita dari pengelola fasilitas yang bekerja dengan kami</h2>
+          <div class="quote-controls">
+            <button class="rail-btn rail-btn--light" type="button" data-quote-prev aria-controls="quote-stage" aria-label="Testimoni sebelumnya">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="quote-count" aria-hidden="true"><span data-quote-current>01</span> / 03</span>
+            <button class="rail-btn rail-btn--light" type="button" data-quote-next aria-controls="quote-stage" aria-label="Testimoni berikutnya">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="quote-stage" id="quote-stage" aria-live="polite">
+          <figure class="quote is-active" data-quote>
+            <span class="quote-sector">[Sektor klien]</span>
+            <blockquote>
+              <p>[Testimoni klien asli. Dua sampai tiga kalimat tentang pengalaman bekerja sama dengan PT YODE, misalnya konsistensi tim di lapangan atau hasil yang dirasakan.]</p>
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="avatar" aria-hidden="true">A</span>
+              <span><strong>[Nama klien]</strong><span>[Jabatan], [Nama perusahaan]</span></span>
+            </figcaption>
+          </figure>
+          <figure class="quote" data-quote hidden>
+            <span class="quote-sector">[Sektor klien]</span>
+            <blockquote>
+              <p>[Testimoni klien asli kedua. Sebaiknya dari sektor berbeda, misalnya fasilitas kesehatan atau produksi makanan dan minuman.]</p>
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="avatar" aria-hidden="true">B</span>
+              <span><strong>[Nama klien]</strong><span>[Jabatan], [Nama perusahaan]</span></span>
+            </figcaption>
+          </figure>
+          <figure class="quote" data-quote hidden>
+            <span class="quote-sector">[Sektor klien]</span>
+            <blockquote>
+              <p>[Testimoni klien asli ketiga. Kutipan pendek lebih kuat daripada paragraf panjang.]</p>
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="avatar" aria-hidden="true">C</span>
+              <span><strong>[Nama klien]</strong><span>[Jabatan], [Nama perusahaan]</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. ARTIKEL TERBARU ============ -->
+    <!-- TODO: kartu artikel belum punya halaman tujuan. Jadikan <a href> ke halaman artikel setelah blog tersedia. -->
+    <section class="articles" id="artikel" aria-labelledby="artikel-title">
+      <div class="panel-dark">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow eyebrow--light">Artikel Terbaru</p>
+              <h2 id="artikel-title" class="h2">Catatan praktis untuk pengelola fasilitas</h2>
+            </div>
+            <div class="articles-actions">
+              <a class="btn btn-primary" href="#konsultasi" data-cta>Diskusikan Kebutuhan Anda</a>
+              <!-- TODO: aktifkan sebagai <a href="/artikel"> setelah halaman blog tersedia -->
+              <button class="btn btn-outline" type="button" disabled>
+                Semua Artikel <span class="btn-note">Segera hadir</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="article-rail" id="article-rail" data-article-rail tabindex="0" aria-label="Artikel terbaru, geser untuk melihat semuanya">
+            <article class="article-card">
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=760&amp;q=72&amp;auto=format&amp;fit=crop"
+                     width="760" height="560" loading="lazy" alt="Juru masak bekerja di dapur produksi komersial">
+                <span class="article-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 16h16M5.5 16a6.5 6.5 0 0 1 13 0M12 9.5V8M10.5 8h3M3.5 19h17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <p class="article-meta"><span>Industri F&amp;B</span><span class="soon">Segera terbit</span></p>
+              <h3 class="article-title">Area produksi makanan: titik yang perlu diperiksa di setiap pergantian shift</h3>
+              <p class="article-excerpt">Lantai, saluran pembuangan, dan permukaan kontak pangan punya standar berbeda. Begini cara menyusun jadwalnya.</p>
+            </article>
+
+            <article class="article-card">
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?w=760&amp;q=72&amp;auto=format&amp;fit=crop"
+                     width="760" height="560" loading="lazy" alt="Interior bangunan yang bersih setelah renovasi">
+                <span class="article-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 20V10.5L12 4l8 6.5V20M9 20v-5.5h6V20M3 20h18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <p class="article-meta"><span>Deep Cleaning</span><span class="soon">Segera terbit</span></p>
+              <h3 class="article-title">Deep cleaning pasca renovasi: urutan kerja agar debu konstruksi tidak kembali</h3>
+              <p class="article-excerpt">Debu halus dari pekerjaan konstruksi mudah turun lagi. Urutan kerja yang tepat mencegah pembersihan berulang.</p>
+            </article>
+
+            <article class="article-card">
+              <div class="article-media">
+                <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=760&amp;q=72&amp;auto=format&amp;fit=crop"
+                     width="760" height="560" loading="lazy" alt="Gedung fasilitas pelayanan kesehatan">
+                <span class="article-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <p class="article-meta"><span>Kesehatan</span><span class="soon">Segera terbit</span></p>
+              <h3 class="article-title">Membersihkan fasilitas kesehatan: membedakan area kritis dan non-kritis</h3>
+              <p class="article-excerpt">Setiap zona punya frekuensi, alat, dan bahan pembersih sendiri. Ini cara memetakannya sebelum jadwal disusun.</p>
+            </article>
+          </div>
+
+          <div class="rail-dots" data-article-dots hidden>
+            <button type="button" aria-controls="article-rail" aria-label="Artikel 1"></button>
+            <button type="button" aria-controls="article-rail" aria-label="Artikel 2"></button>
+            <button type="button" aria-controls="article-rail" aria-label="Artikel 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. CTA: BOOK A CONSULTATION ============ -->
+    <section class="consult" id="konsultasi" aria-labelledby="konsultasi-title">
+      <div class="container">
+        <div class="consult-panel">
+          <div class="consult-copy">
+            <p class="eyebrow eyebrow--light">Book a Consultation</p>
+            <h2 id="konsultasi-title" class="h2 consult-title">Ceritakan fasilitas Anda. Kami susun rencana kerjanya.</h2>
+            <p class="consult-lead">Isi formulir singkat ini. Tim kami akan menghubungi Anda untuk membahas jenis area, jadwal operasional, dan kebutuhan tenaga kebersihan.</p>
+            <ul class="consult-points">
+              <li>Survei lokasi sebelum penawaran</li>
+              <li>Tenaga harian atau deep cleaning terjadwal</li>
+              <li>Laporan pekerjaan melalui Task Management System</li>
+            </ul>
+          </div>
+
+          <form class="consult-form" data-consult-form novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Nama lengkap</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field-error" id="f-name-err" data-error-for="name"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Nama perusahaan</label>
+                <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="f-company-err">
+                <p class="field-error" id="f-company-err" data-error-for="company"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email kantor</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+                <p class="field-error" id="f-email-err" data-error-for="email"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Nomor telepon</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
+                <p class="field-error" id="f-phone-err" data-error-for="phone"></p>
+              </div>
+              <div class="field field--full">
+                <label for="f-type">Jenis fasilitas</label>
+                <div class="select-wrap">
+                  <select id="f-type" name="type" required aria-describedby="f-type-err">
+                    <option value="">Pilih jenis fasilitas</option>
+                    <option>Fasilitas pelayanan kesehatan</option>
+                    <option>Ruang kerja komersial</option>
+                    <option>Ruang produksi makanan &amp; minuman</option>
+                    <option>Fasilitas umum (gym, pilates, dan sejenisnya)</option>
+                    <option>Hotel dan hospitality</option>
+                    <option>Teater atau auditorium</option>
+                    <option>Sekolah atau kampus</option>
+                    <option>Bangunan pasca renovasi</option>
+                  </select>
+                </div>
+                <p class="field-error" id="f-type-err" data-error-for="type"></p>
+              </div>
+              <div class="field field--full">
+                <label for="f-msg">Catatan kebutuhan <span class="optional">(opsional)</span></label>
+                <textarea id="f-msg" name="message" rows="3" placeholder="Contoh: luas area, jumlah lantai, jam operasional"></textarea>
+              </div>
+            </div>
+
+            <div class="form-foot">
+              <button class="btn btn-primary btn-lg" type="submit" data-submit>
+                <span data-submit-label>Jadwalkan Konsultasi</span>
+              </button>
+              <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 9. FOOTER ============ -->
+  <footer class="site-footer" id="kontak" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#beranda">
+            <img src="assets/img/yode-logo-stacked.png" width="242" height="239" loading="lazy"
+                 alt="PT Yasa Optima Daya Ecoclean, Your Optimal Daily Ecoclean. Kembali ke atas">
+          </a>
+          <h2 id="footer-title" class="footer-statement">Tenaga kebersihan profesional untuk ruang kerja, fasilitas kesehatan, dan area produksi.</h2>
+        </div>
+        <a class="btn btn-primary btn-lg" href="#konsultasi" data-cta>Schedule Quick Call</a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-label">Halaman ini</h3>
+          <ul class="footer-links">
+            <li><a href="#sektor">Sektor</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+            <li><a href="#artikel">Artikel</a></li>
+            <li><a href="#konsultasi">Konsultasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--services">
+          <h3 class="footer-label">Layanan</h3>
+          <ul class="footer-services">
+            <li>Tenaga kebersihan fasilitas pelayanan kesehatan</li>
+            <li>Tenaga kebersihan ruang kerja komersial harian</li>
+            <li>Tenaga kebersihan ruang produksi industri makanan &amp; minuman</li>
+            <li>Tenaga kebersihan fasilitas umum: gym, pilates, dan sejenisnya</li>
+            <li>General / deep cleaning bangunan pasca renovasi</li>
+            <li>General / deep cleaning ruang produksi makanan &amp; minuman</li>
+            <li>General / deep cleaning fasilitas umum</li>
+          </ul>
+        </div>
+
+        <!-- TODO: isi data kontak resmi PT YODE -->
+        <div class="footer-col">
+          <h3 class="footer-label">Kontak</h3>
+          <address class="footer-contact">
+            <span>[Alamat kantor PT YODE]</span>
+            <span>[Email resmi]</span>
+            <span>[Nomor telepon / WhatsApp]</span>
+            <span>[Jam operasional]</span>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> PT Yasa Optima Daya Ecoclean. Seluruh hak dilindungi.</p>
+        <a class="to-top" href="#beranda">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
